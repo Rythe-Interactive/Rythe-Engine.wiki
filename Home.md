@@ -1,1 +1,1 @@
-Welcome to the Legion-Engine wiki!
+The engine documentation can be found at [https://docs.legion-engine.com](https://docs.legion-engine.com)
